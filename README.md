@@ -1,3 +1,15 @@
+> **Adaptasi dari karya Jake Schincariol**
+>
+> Repo ini adalah turunan dari [instagram-agent-skill](https://github.com/Jakeschincariol/instagram-agent-skill)
+> karya [Jake Schincariol](https://opusjake.ai), berlisensi MIT. Rancangan, metode, dan kode aslinya
+> adalah karya beliau. Ini bukan versi resmi dan tidak berafiliasi dengan pembuatnya.
+>
+> **Tujuan:** eksperimen pribadi untuk mengadaptasi penilai hook, pemeriksa caption, dan
+> panel gaya tulisan ke bahasa Indonesia.
+>
+> **Status:** tahap awal. Daftar kata dan rumusnya masih berbahasa Inggris, jadi skornya
+> belum berlaku untuk teks Indonesia. Perubahan dicatat di [PERUBAHAN.md](PERUBAHAN.md).
+
 # The Instagram agent skill
 
 Thirteen Claude skills that run an Instagram account. Free, MIT, no signup, no
@@ -22,7 +34,7 @@ see it.
 Paste this into Claude:
 
 ```
-https://github.com/Jakeschincariol/instagram-agent-skill
+https://github.com/nananomad/instagram-agent-skill-id/tree/versi-indonesia
 
 Install this skill, then confirm /ig-reel works.
 ```
@@ -30,15 +42,15 @@ Install this skill, then confirm /ig-reel works.
 Or do it yourself, in Claude Code:
 
 ```bash
-git clone https://github.com/Jakeschincariol/instagram-agent-skill.git
-cp -r instagram-agent-skill/skills/ig-* ~/.claude/skills/
+git clone -b versi-indonesia https://github.com/nananomad/instagram-agent-skill-id.git
+cp -r instagram-agent-skill-id/skills/ig-* ~/.claude/skills/
 ```
 
 Or as a plugin:
 
 ```
-/plugin marketplace add Jakeschincariol/instagram-agent-skill
-/plugin install instagram-agent
+/plugin marketplace add nananomad/instagram-agent-skill-id@versi-indonesia
+/plugin install instagram-agent-id
 ```
 
 Project-local instead of global: copy the same folders into your repo's
